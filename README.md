@@ -33,7 +33,7 @@
 
 ###
 
-<p align="center">
+<p align="left">
   I'm a Full Stack Developer from Bangladesh, focused on building scalable,
   production-ready web applications. I work with modern JavaScript/TypeScript
   technologies across frontend, backend, database management, and cloud infrastructure.
