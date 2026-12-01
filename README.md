@@ -34,16 +34,20 @@
 ###
 
 <p align="center">
-I'm a Full Stack Developer from Bangladesh, focused on building scalable, production-ready web applications. I work with modern JavaScript/TypeScript technologies across frontend, backend, database management, and cloud infrastructure.
-<br><br>
-- 💻 Building real-world full-stack applications using React, Next.js, Node.js, and Express.js.
-- 🗄️ Working with PostgreSQL and Prisma ORM for database design, management, and backend development.
-- ☁️ Handling application deployment and infrastructure management on AWS and VPS environments.
-- 🎨 Exploring modern frontend experiences with GSAP, Three.js, and interactive web technologies.
-- 🤖 Exploring AI-assisted software development and coding agents to improve development workflows.
-- 🧠 Learning Machine Learning to strengthen my understanding of data-driven applications and intelligent systems.
-- 📚 Continuously improving my knowledge of system design, software architecture, data structures, and algorithms.
+  I'm a Full Stack Developer from Bangladesh, focused on building scalable,
+  production-ready web applications. I work with modern JavaScript/TypeScript
+  technologies across frontend, backend, database management, and cloud infrastructure.
 </p>
+
+<ul>
+  <li>💻 Building real-world full-stack applications using React, Next.js, Node.js, and Express.js.</li>
+  <li>🗄️ Working with PostgreSQL and Prisma ORM for database design, management, and backend development.</li>
+  <li>☁️ Handling application deployment and infrastructure management on AWS and VPS environments.</li>
+  <li>🎨 Exploring modern frontend experiences with GSAP, Three.js, and interactive web technologies.</li>
+  <li>🤖 Exploring AI-assisted software development and coding agents to improve development workflows.</li>
+  <li>🧠 Learning Machine Learning to strengthen my understanding of data-driven applications and intelligent systems.</li>
+  <li>📚 Continuously improving my knowledge of system design, software architecture, data structures, and algorithms.</li>
+</ul>
 
 
 ###
