@@ -21,7 +21,7 @@
 
 ###
 
-<h1 align="center">Md. Shahbaz Kamal Chowdhury || Software Engineerr</h1>
+<h1 align="center">Md. Shahbaz Kamal Chowdhury || Software Engineer</h1>
 
 
 
@@ -43,7 +43,7 @@
   <li>💻 Building real-world full-stack applications using React, Next.js, Node.js, and Express.js.</li>
   <li>🗄️ Working with PostgreSQL and Prisma ORM for database design, management, and backend development.</li>
   <li>☁️ Handling application deployment and infrastructure management on AWS and VPS environments.</li>
-  <li>🎨 Exploring modern frontend experiences with GSAP, Three.js, and interactive web technologies.</li>
+  <li>🎨 Working with GSAP to create engaging animations and interactive web experiences, while exploring Three.js for 3D web development.</li>
   <li>🤖 Exploring AI-assisted software development and coding agents to improve development workflows.</li>
   <li>🧠 Learning Machine Learning to strengthen my understanding of data-driven applications and intelligent systems.</li>
   <li>📚 Continuously improving my knowledge of system design, software architecture, data structures, and algorithms.</li>
