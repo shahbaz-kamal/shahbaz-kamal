@@ -21,7 +21,7 @@
 
 ###
 
-<h1 align="center">Md. Shahbaz Kamal Chowdhury || Full Stack Web Developer</h1>
+<h1 align="center">Md. Shahbaz Kamal Chowdhury || Software Engineerr</h1>
 
 
 
@@ -34,10 +34,15 @@
 ###
 
 <p align="center">
-I’m a passionate Full Stack Web Developer from Bangladesh, specializing in the MERN stack. I have hands-on experience building real-world projects while learning and enjoy creating responsive and scalable web applications.<br><br>
-- 🔭 Actively seeking a full-stack developer role to apply my skills in meaningful projects.<br>
-- 📚 Currently exploring NestJS and PostgreSQL to expand my backend development skills.<br>
-- ⚡ In my free time, I enjoy reading novels and playing cricket to stay motivated and inspired.
+I'm a Full Stack Developer from Bangladesh, focused on building scalable, production-ready web applications. I work with modern JavaScript/TypeScript technologies across frontend, backend, database management, and cloud infrastructure.
+<br><br>
+- 💻 Building real-world full-stack applications using React, Next.js, Node.js, and Express.js.
+- 🗄️ Working with PostgreSQL and Prisma ORM for database design, management, and backend development.
+- ☁️ Handling application deployment and infrastructure management on AWS and VPS environments.
+- 🎨 Exploring modern frontend experiences with GSAP, Three.js, and interactive web technologies.
+- 🤖 Exploring AI-assisted software development and coding agents to improve development workflows.
+- 🧠 Learning Machine Learning to strengthen my understanding of data-driven applications and intelligent systems.
+- 📚 Continuously improving my knowledge of system design, software architecture, data structures, and algorithms.
 </p>
 
 
